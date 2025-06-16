@@ -12,10 +12,10 @@ TITRES
 
 TEXTE
 
-*Gras*  
-Italique  
-~Barré~  
-> Citation
+\*Gras*  
+\Italique  
+\~Barré~  
+\> Citation
 ---
 
 
