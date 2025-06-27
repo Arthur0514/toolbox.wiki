@@ -116,6 +116,7 @@ type     utilisation                              quand l'utiliser
 for      nombre de répétitions connu              compter, parcourir un tableau 
 while    répétitions base sur une conditions      attendre une saisie surveiller un état
 
-##  9. Types de données en Java
+##  9. Types de données en Java$
+
 
 
