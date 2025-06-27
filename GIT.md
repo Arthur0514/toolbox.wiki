@@ -5,7 +5,6 @@
 ---
 
 ## 1. Initialiser un projet Git
-
 ```bash
 git init
 
