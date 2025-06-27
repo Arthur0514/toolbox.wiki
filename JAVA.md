@@ -96,3 +96,26 @@ java MonProgramme
 // Ceci est un commentaire
 /* Ceci est un commentaire
    sur plusieurs lignes */
+
+## 8. La boucle while en Java
+
+
+int compteur = 0;
+while (compteur < 5) {
+    System.out.println("Compteur : " + compteur);
+    compteur++;
+}
+# Explication :
+La condition (compteur < 5) est testée avant chaque tour.
+Tant qu'elle est vraie, le bloc de code s'exécute.
+Si la condition est fausse dès le début, la boucle ne s’exécute jamais.
+
+## Différence entre while et for
+type     utilisation                              quand l'utiliser
+
+for      nombre de répétitions connu              compter, parcourir un tableau 
+while    répétitions base sur une conditions      attendre une saisie surveiller un état
+
+##  9. Types de données en Java
+
+
