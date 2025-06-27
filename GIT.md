@@ -40,7 +40,7 @@ git clone https://github.com/utilisateur/nom-du-repo.git
 echo "# MonProjet" > README.md
 
 ##Voir l'historique des commits :
-history
+git log
 
 
 _Arthur manchon_
